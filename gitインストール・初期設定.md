@@ -1,1 +1,1 @@
-EC2にgitをインストールし、gitからpullするまで
+EC2にgitをインストールし、gitからpullするまでを記載
